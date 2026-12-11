@@ -1,0 +1,24 @@
+# game-ready artifacts + QA outputs (regenerated)
+assets/rigged/
+assets/imported/
+assets/glb/
+assets/samples/
+assets/anymate/
+data/
+__pycache__/
+*.pyc
+
+# Mixamo FBX is not redistributed (Adobe terms); the forge keeps them locally
+assets/mixamo/
+
+# FT corpus is regenerated against this pipeline (untracked, portable traces)
+traces/
+
+# viewer manifest is generated (re-run scripts/build_viewer_manifest.py)
+web/manifest.json
+
+# generated dataset artifacts (rebuilt from traces/)
+ft-orchestrator.jsonl
+ft-orchestrator-eval.jsonl
+ft-orchestrator-stats.json
+.uvgami-engines/

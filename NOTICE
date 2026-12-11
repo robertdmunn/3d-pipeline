@@ -1,0 +1,55 @@
+3d-pipeline — Attribution Notice
+===============================
+
+This repository is a pipeline that assembles and adapts third-party open-source
+software and data. It is not itself a fork of any of the projects below; it
+wraps, retargets, and benchmarks them. Full attribution per project:
+
+Rigging / skeleton + skin prediction
+------------------------------------
+- UniRig — VAST-AI-Research / Tsinghua, SIGGRAPH 2025.
+  https://github.com/VAST-AI-Research/UniRig  (MIT)
+  Used for learned skeleton + skin inference. This repo conforms its output to
+  the Mixamo 63-bone hierarchy.
+- RigAnything — Adobe / UCSD, SIGGRAPH TOG 2025.
+  https://github.com/Isabella98Liu/RigAnything  (weights: HF Isabellaliu/RigAnything)
+  Template-free autoregressive rigging; trialled as an alternative rig source.
+- Anymate — Stanford, arXiv 2505.06227.
+  https://github.com/yfde/Anymate  (weights: HF yfdeng/Anymate)
+  Used as an objective ground-truth benchmark for rig accuracy.
+- SkinTokens / TokenRig — arXiv 2602.04805. Evaluated, not integrated.
+- AniGen — VAST-AI-Research, arXiv 2604.08746. Evaluated only; its cuBVH
+  dependency is non-commercial, so no derived assets are shipped.
+
+Animation / motion
+------------------
+- Mixamo — Adobe. https://www.mixamo.com
+  Idle/walk/run/turn FBX packs and the 63-bone name hierarchy that this
+  pipeline's clips are retargeted onto.
+
+Image -> 3D
+-----------
+- Stable Fast 3D — wrapped by scripts/image_to_3d.py (env-gated, not bundled).
+- TRELLIS / Hunyuan3D-2 class models — referenced as candidates, not wired.
+
+UV / mesh tooling
+-----------------
+- xatlas — mesh UV unwrapping.
+- OptCuts — mesh segmentation / UV unwrapping.
+- AutoRemesher — Blender add-on for quad retopology.
+- Blender — https://www.blender.org  (GPL). Headless bpy is the workhorse for
+  mesh prep, rigging, skinning, and export.
+
+Viewer / web
+------------
+- three.js — https://threejs.org  (MIT). Bundled under web/vendor for the
+  in-browser asset viewer.
+
+Data / assets
+-------------
+- Scenario 3D Collection — CC BY 4.0 (attribution required).
+- Mixamo sample rigs (e.g. "X Bot") — Adobe, used as a template rig.
+
+Licenses of the upstream projects are their own; consult each project's
+repository for the authoritative terms. Nothing here re-licenses an upstream
+project.

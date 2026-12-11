@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>3d-pipeline viewer</title>
+<style></style>
+<link rel="stylesheet" href="./style.css" />
+<script type="importmap">
+{
+	"imports": {
+		"three": "./vendor/three.module.js",
+		"three/addons/utils/BufferGeometryUtils.js": "./utils/BufferGeometryUtils.js"
+	}
+}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">3D-PIPELINE</span>
+  <span class="tag">rigged asset viewer</span>
+  <span class="status" id="status">loading…</span>
+</header>
+<main class="layout">
+  <aside class="sidebar">
+    <label for="asset-select">Asset</label>
+    <select id="asset-select"></select>
+    <div class="sidebar-hint">Rendered/rigged GLBs in <code>assets/rigged/</code></div>
+  </aside>
+  <section class="viewport">
+    <div id="stage"></div>
+  </section>
+  <aside class="clips">
+    <label>Clip</label>
+    <div id="clip-list" class="clip-list"></div>
+    <div class="transport">
+      <button id="btn-play">⏸</button>
+      <button id="btn-reset">⟲</button>
+    </div>
+    <div class="transport" style="margin-top:6px">
+      <button id="btn-plane" class="btn-plane">contact plane: on</button>
+      <button id="btn-bones" class="btn-bones">bones: off</button>
+    </div>
+    <div class="transport" style="margin-top:6px">
+      <button id="btn-hand-l" class="btn-hand">focus L hand</button>
+      <button id="btn-hand-r" class="btn-hand">focus R hand</button>
+    </div>
+    <div class="transport" style="margin-top:6px">
+      <button id="btn-hand-mode" class="btn-hand">move: whole bone</button>
+    </div>
+    <div class="transport" style="margin-top:6px">
+      <button id="btn-skin-mode" class="btn-hand">skin: mesh follows</button>
+    </div>
+    <div class="transport" style="margin-top:6px">
+      <button id="btn-hand-edit" class="btn-hand">hand edit: off</button>
+      <button id="btn-hand-reset" class="btn-hand" disabled>reset edits</button>
+      <button id="btn-hand-export" class="btn-hand" disabled>export edits</button>
+    </div>
+    <div id="hand-hint" class="hand-hint">Whole-bone mode moves the attachment with the joint. Joint mode pins the attachment and moves only the distal joint. Drag to move, shift-drag to roll.</div>
+    <div id="meta" class="meta"></div>
+    <div class="contracts-label">Contracts</div>
+    <div id="contracts" class="contracts"></div>
+  </aside>
+</main>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+cyborg|assets/samples/cyborg.vrm|--source seed --stages image_qa,auto_rig,face_qa
+avatarsample_a|assets/samples/AvatarSample_A.vrm|--source seed --stages image_qa,auto_rig,face_qa
+avatarsample_b|assets/samples/AvatarSample_B.vrm|--source seed --stages image_qa,auto_rig,face_qa
+avatarsample_c|assets/samples/AvatarSample_C.vrm|--source seed --stages image_qa,auto_rig,face_qa
+vrm1_twist|assets/samples/VRM1_Constraint_Twist_Sample.vrm|--source seed --stages image_qa,auto_rig,face_qa
+fem_vroid|assets/samples/fem_vroid.vrm|--source seed --stages image_qa,auto_rig,face_qa
+masc_vroid|assets/samples/masc_vroid.vrm|--source seed --stages image_qa,auto_rig,face_qa
+man|assets/samples/man.vrm|--source seed --stages image_qa,auto_rig,face_qa
+man3|assets/samples/man3.vrm|--source seed --stages image_qa,auto_rig,face_qa
+man2|assets/samples/man2.vrm|--source seed --stages image_qa,auto_rig,face_qa
+seed_san|assets/samples/Seed-san.vrm|--source seed --stages image_qa,auto_rig,face_qa
+avatar_orion|assets/samples/Avatar_Orion.vrm|--source seed --stages image_qa,auto_rig,face_qa
+anymate_3130|assets/anymate/anymate_3130.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_822|assets/anymate/anymate_822.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_905|assets/anymate/anymate_905.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2737|assets/anymate/anymate_2737.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1181|assets/anymate/anymate_1181.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2687|assets/anymate/anymate_2687.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2347|assets/anymate/anymate_2347.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1710|assets/anymate/anymate_1710.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2765|assets/anymate/anymate_2765.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4433|assets/anymate/anymate_4433.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1765|assets/anymate/anymate_1765.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2616|assets/anymate/anymate_2616.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1482|assets/anymate/anymate_1482.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4651|assets/anymate/anymate_4651.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_660|assets/anymate/anymate_660.glb|--source seed --stages auto_rig
+anymate_496|assets/anymate/anymate_496.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4196|assets/anymate/anymate_4196.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_172|assets/anymate/anymate_172.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2193|assets/anymate/anymate_2193.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4185|assets/anymate/anymate_4185.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2434|assets/anymate/anymate_2434.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2965|assets/anymate/anymate_2965.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3126|assets/anymate/anymate_3126.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3573|assets/anymate/anymate_3573.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1026|assets/anymate/anymate_1026.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_477|assets/anymate/anymate_477.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3329|assets/anymate/anymate_3329.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2396|assets/anymate/anymate_2396.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3360|assets/anymate/anymate_3360.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2119|assets/anymate/anymate_2119.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3055|assets/anymate/anymate_3055.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4096|assets/anymate/anymate_4096.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1108|assets/anymate/anymate_1108.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3183|assets/anymate/anymate_3183.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1814|assets/anymate/anymate_1814.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4550|assets/anymate/anymate_4550.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2997|assets/anymate/anymate_2997.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1421|assets/anymate/anymate_1421.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2336|assets/anymate/anymate_2336.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4174|assets/anymate/anymate_4174.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2498|assets/anymate/anymate_2498.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1837|assets/anymate/anymate_1837.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3387|assets/anymate/anymate_3387.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_5230|assets/anymate/anymate_5230.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_139|assets/anymate/anymate_139.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_5093|assets/anymate/anymate_5093.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_882|assets/anymate/anymate_882.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4616|assets/anymate/anymate_4616.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3924|assets/anymate/anymate_3924.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4711|assets/anymate/anymate_4711.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_5156|assets/anymate/anymate_5156.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3370|assets/anymate/anymate_3370.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_671|assets/anymate/anymate_671.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4717|assets/anymate/anymate_4717.glb|--source anymate-test --stages auto_rig --remesh 0 --no-weld
+anymate_846|assets/anymate/anymate_846.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2721|assets/anymate/anymate_2721.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_5507|assets/anymate/anymate_5507.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2513|assets/anymate/anymate_2513.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2329|assets/anymate/anymate_2329.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4966|assets/anymate/anymate_4966.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4670|assets/anymate/anymate_4670.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_5371|assets/anymate/anymate_5371.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_5069|assets/anymate/anymate_5069.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3449|assets/anymate/anymate_3449.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3265|assets/anymate/anymate_3265.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_5493|assets/anymate/anymate_5493.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2669|assets/anymate/anymate_2669.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4168|assets/anymate/anymate_4168.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_380|assets/anymate/anymate_380.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3546|assets/anymate/anymate_3546.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3101|assets/anymate/anymate_3101.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1921|assets/anymate/anymate_1921.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1693|assets/anymate/anymate_1693.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4189|assets/anymate/anymate_4189.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2693|assets/anymate/anymate_2693.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_5475|assets/anymate/anymate_5475.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1816|assets/anymate/anymate_1816.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4110|assets/anymate/anymate_4110.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3025|assets/anymate/anymate_3025.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4384|assets/anymate/anymate_4384.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_220|assets/anymate/anymate_220.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4379|assets/anymate/anymate_4379.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3311|assets/anymate/anymate_3311.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1930|assets/anymate/anymate_1930.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_4489|assets/anymate/anymate_4489.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3856|assets/anymate/anymate_3856.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_1031|assets/anymate/anymate_1031.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3422|assets/anymate/anymate_3422.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_2804|assets/anymate/anymate_2804.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3069|assets/anymate/anymate_3069.glb|--source anymate-test --stages auto_rig --remesh 0
+anymate_3385|assets/anymate/anymate_3385.glb|--source anymate-test --stages auto_rig --remesh 0
+astronaut|assets/generated/astronaut.vrm|--source seed --stages face_qa
+barbarian|assets/generated/barbarian.vrm|--source seed --stages face_qa
+fox-mascot|assets/generated/fox-mascot.vrm|--source seed --stages face_qa
+knight|assets/generated/knight.vrm|--source seed --stages face_qa
+mage_clean|assets/generated/mage_clean.vrm|--source seed --stages face_qa
+mage_dbg0|assets/generated/mage_dbg0.vrm|--source seed --stages face_qa
+mage_dbg|assets/generated/mage_dbg.vrm|--source seed --stages face_qa
+mage_refined|assets/generated/mage_refined.vrm|--source seed --stages face_qa
+mage_refined_wfix|assets/generated/mage_refined_wfix.vrm|--source seed --stages face_qa
+mage_rigged|assets/generated/mage_rigged.vrm|--source seed --stages face_qa
+mage_simple_refined|assets/generated/mage_simple_refined.vrm|--source seed --stages face_qa
+mage_simple_springs|assets/generated/mage_simple_springs.vrm|--source seed --stages face_qa
+mage_simple_unirig|assets/generated/mage_simple_unirig.vrm|--source seed --stages face_qa
+mage_simple|assets/generated/mage_simple.vrm|--source seed --stages face_qa
+mage_unirig|assets/generated/mage_unirig.vrm|--source seed --stages face_qa
+mage|assets/generated/mage.vrm|--source seed --stages face_qa
+man2_refined|assets/generated/man2_refined.vrm|--source seed --stages face_qa
+man2_unirig|assets/generated/man2_unirig.vrm|--source seed --stages face_qa
+man3_ht|assets/generated/man3_ht.vrm|--source seed --stages face_qa
+man3_refined_ht|assets/generated/man3_refined_ht.vrm|--source seed --stages face_qa
+man3_refined|assets/generated/man3_refined.vrm|--source seed --stages face_qa
+man3_unirig|assets/generated/man3_unirig.vrm|--source seed --stages face_qa
+man_refined|assets/generated/man_refined.vrm|--source seed --stages face_qa
+man_unirig|assets/generated/man_unirig.vrm|--source seed --stages face_qa
+orc-marauder|assets/generated/orc-marauder.vrm|--source seed --stages face_qa
+robot-humanoid|assets/generated/robot-humanoid.vrm|--source seed --stages face_qa
+samurai|assets/generated/samurai.vrm|--source seed --stages face_qa
+street-kid|assets/generated/street-kid.vrm|--source seed --stages face_qa
+knight_mixed|assets/generated/knight.vrm|--source seed --stages auto_rig,face_qa
+astronaut_mixed|assets/generated/astronaut.vrm|--source seed --stages auto_rig,face_qa
+fox-mascot_mixed|assets/generated/fox-mascot.vrm|--source seed --stages auto_rig,face_qa
+mage_clean_mixed|assets/generated/mage_clean.vrm|--source seed --stages auto_rig,face_qa
+mage_dbg_mixed|assets/generated/mage_dbg.vrm|--source seed --stages auto_rig,face_qa
+mage_refined_mixed|assets/generated/mage_refined.vrm|--source seed --stages auto_rig,face_qa
+mage_rigged_mixed|assets/generated/mage_rigged.vrm|--source seed --stages auto_rig,face_qa
+mage_simple_refined_mixed|assets/generated/mage_simple_refined.vrm|--source seed --stages auto_rig,face_qa
+mage_simple_unirig_mixed|assets/generated/mage_simple_unirig.vrm|--source seed --stages auto_rig,face_qa
+mage_unirig_mixed|assets/generated/mage_unirig.vrm|--source seed --stages auto_rig,face_qa
+man2_refined_mixed|assets/generated/man2_refined.vrm|--source seed --stages auto_rig,face_qa
+man3_refined_mixed|assets/generated/man3_refined.vrm|--source seed --stages auto_rig,face_qa
+man_unirig_mixed|assets/generated/man_unirig.vrm|--source seed --stages auto_rig,face_qa
+street-kid_mixed|assets/generated/street-kid.vrm|--source seed --stages auto_rig,face_qa
+man_refined_mixed|assets/generated/man_refined.vrm|--source seed --stages auto_rig,face_qa
+robot-humanoid_mixed|assets/generated/robot-humanoid.vrm|--source seed --stages auto_rig,face_qa
